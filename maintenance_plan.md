@@ -1,5 +1,5 @@
-Instalação
-============
+## Instalação
+
 
 Instale o módulo.
 
@@ -16,8 +16,7 @@ Verifique se você não possui várias solicitações 'preventivas' em um estág
 marcado como 'Solicitação realizada' e na mesma 'Data da solicitação' que o equipamento ou
 a instalação do módulo falhará com um erro do usuário.
 
-Uso
-=====
+## Uso
 
 Em vez de definir um período e uma duração para apenas uma manutenção preventiva
 por equipamento, você pode definir vários tipos de manutenção preventiva para cada
