@@ -7,26 +7,24 @@ Available addons
 ----------------
 addon | version | summary
 --- | --- | ---
-[base_maintenance](base_maintenance/) | 12.0.1.0.0 | This module extends the functionality of Odoo Maintenance module to add some basic features that are standard in other Odoo apps.
-[base_maintenance_group](base_maintenance_group/) | 12.0.1.0.0 | This module provides a security group category 'Maintenance' with two new user groups.
-[maintenance_equipment_contract](maintenance_equipment_contract/) | 12.0.1.0.0 | This module links maintenance equipment with supplier contracts. To link an equipment go to the contract's form and add it to the Equipments field.
-[maintenance_equipment_custom_info](maintenance_equipment_custom_info/) | 12.0.1.0.0 | This module extends maintenance equipments to allow having custom properties on them.
-[maintenance_equipment_hierarchy](maintenance_equipment_hierarchy/) | 12.0.1.0.0 | This module allows to manage a hierarchy of equipments.
-[maintenance_equipment_scrap](maintenance_equipment_scrap/) | 12.0.1.0.0 | This module improves the action of scrapping an equipment, sending a message and automatically setting the scrap date when the action is performed.
-[maintenance_equipment_sequence](maintenance_equipment_sequence/) | 12.0.1.0.0 | This module introduces a sequence to the maintenance equipment managed from the maintenance equipment category
-[maintenance_equipment_status](maintenance_equipment_status/) | 12.0.1.0.0 | This module allows to indicate status of an equipment.
-[maintenance_equipment_tags](maintenance_equipment_tags/) | 12.0.1.0.0 | Adds category tags to equipment
-[maintenance_plan](maintenance_plan/) | 12.0.1.0.0 | This module extends the functionality of Odoo Maintenance module by allowing an equipment to have different preventive maintenance kinds.
-[maintenance_plan_activity](maintenance_plan_activity/) | 12.0.1.0.0 | This module allows defining in the maintenance plan activities that will be created once the maintenance requests are created as a consequence of the plan itself.
-[maintenance_project](maintenance_project/) | 12.0.1.0.0 | This module extends the functionality of Odoo Maintenance module adding this features on Odoo Project module.
-[maintenance_project_plan](maintenance_project_plan/) | 12.0.1.0.0 | This module adds project and task fields to a Maintenance Plan, which will be automatically propagated to any maintenance request generated from a Plan.
-[maintenance_remote](maintenance_remote/) | 12.0.1.0.0 | This module allows to show the remote on a maintenance request where the issue was created. It is useful on requests related to IT
-[maintenance_request_sequence](maintenance_request_sequence/) | 12.0.1.0.0 | Adds a sequence field to maintenance teams. Maintenance requests will follow the sequence of its team.
-[maintenance_request_stage_transition](maintenance_request_stage_transition/) | 12.0.1.0.0 | It allows to define the next stages of a stage and shows them on the header buttons.
-[maintenance_team_hierarchy](maintenance_team_hierarchy/) | 12.0.1.0.0 | This addon allows to define a hierarchy of teams and teams show the related requests.
-[maintenance_timesheet](maintenance_timesheet/) | 12.0.1.0.0 | This module adds timesheets to a request.
-
-
+[base_maintenance](base_maintenance/) | 12.0.1.0.0 | Este módulo estende a funcionalidade do módulo Manutenção do Odoo para adicionar alguns recursos básicos que são padrão em outros aplicativos Odoo.
+[base_maintenance_group](base_maintenance_group/) | 12.0.1.0.0 | Este módulo fornece uma categoria de grupo de segurança 'Manutenção' com dois novos grupos de usuários.
+[maintenance_equipment_contract](maintenance_equipment_contract/) | 12.0.1.0.0 | Este módulo vincula equipamentos de manutenção a contratos de fornecedores. Para vincular um equipamento, acesse o formulário do contrato e adicione-o ao campo Equipamentos.
+[maintenance_equipment_custom_info](maintenance_equipment_custom_info/) | 12.0.1.0.0 | Este módulo estende os equipamentos de manutenção para permitir ter propriedades personalizadas neles.
+[maintenance_equipment_hierarchy](maintenance_equipment_hierarchy/) | 12.0.1.0.0 | Este módulo permite gerenciar uma hierarquia de equipamentos.
+[maintenance_equipment_scrap](maintenance_equipment_scrap/) | 12.0.1.0.0 | Este módulo aprimora a ação de demolir um equipamento, enviando uma mensagem e definindo automaticamente a data da demolição quando a ação é executada.
+[maintenance_equipment_sequence](maintenance_equipment_sequence/) | 12.0.1.0.0 | Este módulo apresenta uma sequência para o equipamento de manutenção gerenciado na categoria de equipamentos de manutenção.
+[maintenance_equipment_status](maintenance_equipment_status/) | 12.0.1.0.0 | Este módulo permite indicar o status de um equipamento.
+[maintenance_equipment_tags](maintenance_equipment_tags/) | 12.0.1.0.0 | Adiciona tags de categoria ao equipamento
+[maintenance_plan](maintenance_plan/) | 12.0.1.0.0 | Este módulo amplia a funcionalidade do módulo Odoo Maintenance, permitindo que um equipamento tenha diferentes tipos de manutenção preventiva.
+[maintenance_plan_activity](maintenance_plan_activity/) | 12.0.1.0.0 | Este módulo permite definir as atividades do plano de manutenção que serão criadas quando as solicitações de manutenção forem criadas como conseqüência do próprio plano.
+[maintenance_project](maintenance_project/) | 12.0.1.0.0 | Este módulo amplia a funcionalidade do módulo Odoo Maintenance, adicionando esses recursos ao módulo Odoo Project.
+[maintenance_project_plan](maintenance_project_plan/) | 12.0.1.0.0 | Este módulo adiciona campos de projeto e tarefa a um plano de manutenção, que será propagado automaticamente para qualquer solicitação de manutenção gerada a partir de um plano.
+[maintenance_remote](maintenance_remote/) | 12.0.1.0.0 | Este módulo permite mostrar o controle remoto em uma solicitação de manutenção onde o problema foi criado. É útil em solicitações relacionadas à TI.
+[maintenance_request_sequence](maintenance_request_sequence/) | 12.0.1.0.0 | Adiciona um campo de sequência às equipes de manutenção. Os pedidos de manutenção seguirão a sequência de sua equipe.
+[maintenance_request_stage_transition](maintenance_request_stage_transition/) | 12.0.1.0.0 | Permite definir os próximos estágios de um estágio e os mostra nos botões do cabeçalho.
+[maintenance_team_hierarchy](maintenance_team_hierarchy/) | 12.0.1.0.0 | Este complemento permite definir uma hierarquia de equipes e as equipes mostram as solicitações relacionadas.
+[maintenance_timesheet](maintenance_timesheet/) | 12.0.1.0.0 | Este módulo adiciona planilhas de horas a uma solicitação.
 
 
 
