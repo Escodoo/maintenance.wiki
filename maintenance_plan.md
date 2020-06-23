@@ -1,45 +1,45 @@
-Installation
+Instalação
 ============
 
-Install the module.
+Instale o módulo.
 
-Should you already use the maintenance module and have equipments with field
-'Preventive Maintenance Frequency' defined, a new maintenance plan will be
-automatically created on these equipments with maintenance kind 'Install'.
+Se você já utiliza o módulo de manutenção e possui equipamentos com campo
+'Freqüência de Manutenção Preventiva' definida, um novo plano de manutenção será
+automaticamente criado nesses equipamentos com o tipo de manutenção 'Instalar'.
 
-Moreover if a Request of type 'preventive' exists, whose stage isn't marked as
-'Request done', and has a Request Date matching the equipment's
-'Next Preventive Maintenance', the request will be updated with the
-'Install' maintenance kind.
+Além disso, se existir uma solicitação do tipo 'preventiva', cujo estágio não está marcado como
+'Solicitação concluída' e possui uma Data de solicitação correspondente à
+'Próxima manutenção preventiva', a solicitação será atualizada com o
+Tipo de manutenção 'Instalar'.
 
-Make sure you don't have multiple 'preventive' requests at a stage which isn't
-marked as 'Request done' and on the same 'Request date' as the equipment or
-the module installation will fail with a User Error.
+Verifique se você não possui várias solicitações 'preventivas' em um estágio que não seja
+marcado como 'Solicitação realizada' e na mesma 'Data da solicitação' que o equipamento ou
+a instalação do módulo falhará com um erro do usuário.
 
-Usage
+Uso
 =====
 
-Instead of defining a period and duration for only one preventive maintenance
-per equipment, you can define multiple preventive maintenance kind for each
-equipment.
+Em vez de definir um período e uma duração para apenas uma manutenção preventiva
+por equipamento, você pode definir vários tipos de manutenção preventiva para cada
+equipamento.
 
-Maintenance Kinds have to be defined through the configuration menu. Their name
-have to be unique and can be set as active or inactive, should these not be
-used anymore.
+Os tipos de manutenção devem ser definidos através do menu de configuração. O nome deles
+deve ser único e pode ser definido como ativo ou inativo, caso não sejam
+usado mais.
 
-On any equipment over the maintenance tab, the maintenance plan be accessible,
-allowing to add different maintenance kind with their
-own frequency and duration. The next maintenance date will then be computed
-automatically according to the start's date and the frequency defined, but the
-maintenance request won't be created automatically as is the case in Odoo's
-Maintenance module. In the plan there's also a field allowing the user to set the
-maintenance horizon, insert the instructions to follow on the maintenance that
-will be forwarded to the maintenance request generated from the plan.
+Em qualquer equipamento na guia de manutenção, o plano de manutenção deve estar acessível,
+permitindo adicionar diferentes tipos de manutenção com seus
+própria frequência e duração. A próxima data de manutenção será calculada
+automaticamente de acordo com a data de início e a frequência definida, mas o
+A solicitação de manutenção não será criada automaticamente, como é o caso do Odoo.
+Módulo de manutenção. No plano, há também um campo que permite ao usuário definir o
+horizonte de manutenção, insira as instruções a seguir na manutenção que
+será encaminhado para a solicitação de manutenção gerada a partir do plano.
 
-This module uses the original Cron job of Odoo's Maintenance module to generate
-maintenance requests. To do so, it takes into account the planning horizon and
-generates all maintenance requests whose schedule date would fall inside that
-planning horizon. Therefore, the maintenance manager can have a proper planning
-of how many maintenance requests are programming for the future. Leaving planning
-horizon to 0 will only create those maintenance request that are scheduled for
-today.
+Este módulo usa o trabalho Cron original do módulo de Manutenção do Odoo para gerar
+solicitações de manutenção. Para isso, leva em consideração o horizonte de planejamento e
+gera todas as solicitações de manutenção cuja data de agendamento se enquadra nessa
+horizonte de planejamento. Portanto, o gerente de manutenção pode ter um planejamento adequado
+de quantas solicitações de manutenção estão programadas para o futuro. Sair do planejamento
+horizonte a 0 criará apenas as solicitações de manutenção agendadas para
+hoje.
