@@ -1,11 +1,10 @@
-Odoo modules for businesses that involves maintenance tasks.
-
+Módulos Odoo para empresas que envolvem tarefas de manutenção.
 
 [//]: # (addons)
 
-Available addons
+Módulos Disponíveis
 ----------------
-addon | version | summary
+Módulo | Versão | Sumário
 --- | --- | ---
 [base_maintenance](base_maintenance/) | 12.0.1.0.0 | Este módulo estende a funcionalidade do módulo Manutenção do Odoo para adicionar alguns recursos básicos que são padrão em outros aplicativos Odoo.
 [base_maintenance_group](base_maintenance_group/) | 12.0.1.0.0 | Este módulo fornece uma categoria de grupo de segurança 'Manutenção' com dois novos grupos de usuários.
