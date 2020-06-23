@@ -1,1 +1,1 @@
-Welcome to the maintenance wiki!
+Odoo modules for businesses that involves maintenance tasks.
